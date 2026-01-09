@@ -1,0 +1,12 @@
+# Requirements for ArcGIS Portal Imagery Layer Inventory Script
+# Compatible with ArcGIS Portal 11.3+
+
+# ArcGIS API for Python - Core library for ArcGIS Portal/Online integration
+arcgis>=2.0.0
+
+# Data manipulation and Excel export
+pandas>=1.3.0
+openpyxl>=3.0.0
+
+# Additional dependencies that may be required
+requests>=2.25.0
